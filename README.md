@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Deploy Link: https://novelverse-lemon.vercel.app/ 
+
 First, run the development server:
 
 ```bash
