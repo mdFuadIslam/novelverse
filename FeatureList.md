@@ -78,7 +78,7 @@
   - Gift points to other users
 
 ### **7. Creator Earnings** 
-  **Earning**
+- **Earning**
   - Profit sharing
   - Direct donations
 - **Payout System**
